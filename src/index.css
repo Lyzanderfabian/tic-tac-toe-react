@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Inter', sans-serif;
+    --color-bg-darker: oklch(0.70 0.065 233);
+    --color-bg-dark: oklch(0.92 0.065 233);
+    --color-bg: oklch(0.96 0.065 233);
+    --color-bg-light: oklch(1 0.065 233);
+    --color-text: oklch(0.15 0.13 233);
+    --color-text-muted: oklch(0.4 0.13 233);
+    --color-highlight: oklch(0.5 0.2 261);
+    --color-border: oklch(0.4 0.2 261);
+    --color-border-muted: oklch(0.3 0.2 261);
+    --color-blue-tile: hsl(240, 100%, 50%);
+    --color-red-tile: hsl(0, 100%, 50%);
+}
+
+@layer base {
+    * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}}
+
+html, body, #root {
+  height: 100%;
+}
