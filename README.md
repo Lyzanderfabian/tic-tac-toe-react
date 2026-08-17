@@ -1,14 +1,16 @@
 # Tic-Tac-Toe
 
-A two-player turn-based Tic-Tac-Toe game.
+A turn-based Tic-Tac-Toe game.
 
 ## How to run it
 
 Clone the repo and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/tic-tac-toe-react.git
+git clone https://github.com/Lyzanderfabian/tic-tac-toe-react.git
+
 cd tic-tac-toe-react
+
 npm install
 ```
 

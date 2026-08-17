@@ -1,4 +1,4 @@
-import { useEffect, useState, useRef } from "react"
+import { useEffect, useState } from "react"
 
 const App = () => {
     const [resetKey, setResetKey] = useState(0);
@@ -18,7 +18,7 @@ const App = () => {
 
 const Header = () => {
     return (
-        <div className= "flex justify-center p-4 items-center w-full bg-bg" >
+        <div className= "flex justify-center p-4 items-center w-full bg-bg shadow-lg" >
             <h1 className="text-2xl font-bold font-sans">TIK TAK TOE</h1>
         </div>
     )
@@ -135,7 +135,7 @@ const Board = ({turnIncrement, check}) => {
         console.log(arrayReference)
         
 
-        const answer = arrayReference.map((search) => {
+        arrayReference.map((search) => {
             const notNull = search.every(element => element !== null) ? true : false;
             if (notNull){
                 const look = search.reduce((sum, item) => {return sum + item}, 0)
@@ -203,6 +203,7 @@ const TurnCounter = ({turn}) => {
     const [isPlayer1, setIsPlayer1] = useState(false);
 
     useEffect(() => {
+        
         setIsPlayer1(!isPlayer1);
     }, [turn])
 
